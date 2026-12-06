@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-cn-cli"
+version = "0.1.0"
+description = "Chinese-first command line chat client for xAI Grok / Grok 中文命令行聊天工具"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "guolocheng" }]
+keywords = ["grok", "xai", "cli", "chat", "chinese", "中文"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Communications :: Chat",
+]
+
+[project.scripts]
+grok-cn = "grok_cn_cli.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/guolocheng/grok-cn-cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
